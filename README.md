@@ -26,3 +26,7 @@ First public edition, content filled and translated from the Vietnamese original
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Acknowledgment
+
+These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system. No third-party text is reproduced here.
