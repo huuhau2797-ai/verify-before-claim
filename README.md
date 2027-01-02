@@ -1,12 +1,17 @@
 # Verify Before Claim
 
-Verify fresh evidence after every step: file exists, size and hash match.
+# Exit code 0 is not proof. It's a rumor.
+
+**Fresh evidence after every step: file exists, size matches, hash matches. Then claim done.**
+
+Agents declare victory on the strength of a success message. Meanwhile the file is empty, the copy is stale, the upload silently truncated. 'Done' without fresh evidence is just optimism with formatting.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: verification, reliability, ai-agents.
+No evidence, no 'done'.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system.
+*Battle-tested in a working personal AI system, where every
+principle was written after a real task went wrong.*
